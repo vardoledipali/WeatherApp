@@ -97,6 +97,9 @@ The dashboard displays the following information:
 | Wind Speed | Wind speed in m/s |
 | Weather Condition | Current weather status |
 
+## Check Project Live ##
+ https://weatherapp-uhdy.onrender.com
+ 
 ## 🔒 Security & Configuration
 
 - API credentials are managed through environment variables.
